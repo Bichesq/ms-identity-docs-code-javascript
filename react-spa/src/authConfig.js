@@ -13,8 +13,8 @@ import { LogLevel } from "@azure/msal-browser";
 
 export const msalConfig = {
     auth: {
-        clientId: "Enter_the_Application_Id_Here",
-        authority: "https://login.microsoftonline.com/Enter_the_Tenant_Info_Here",
+        clientId: "e3219ccc-2f99-425c-b060-3902ded7701a",
+        authority: "https://login.microsoftonline.com/2d66690a-4e73-4e25-ac2b-891bc1169943",
         redirectUri: "http://localhost:3000",
     },
     cache: {
